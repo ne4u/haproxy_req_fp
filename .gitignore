@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+*.swp
+*.swo
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Rust
+haproxy_req_fp_spoa_rust/target/
+
+# Benchmark build artifacts and generated outputs
+benchmark/haproxy
+benchmark/configs/
+benchmark/results/
+benchmark/*.log
+
+# Local environment / secrets
+.env
+*.local.toml
+*.local.json

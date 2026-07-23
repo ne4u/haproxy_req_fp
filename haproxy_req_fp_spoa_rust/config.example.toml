@@ -1,0 +1,13 @@
+host = "0.0.0.0"
+port = 9002
+
+[http]
+endpoint = "https://siem.example.com/ingest"
+batch_size = 100
+max_age_ms = 100
+timeout = 5
+insecure = false
+
+[http.headers]
+# Replace with a real value only in a local config file; do not commit secrets.
+Authorization = "Bearer <your-token>"

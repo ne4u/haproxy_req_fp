@@ -1,0 +1,17 @@
+# Example configuration for haproxy_req_fp_spoa.py.
+# Use with: python3 haproxy_req_fp_spoa.py --config haproxy_req_fp_spoa.toml
+#
+# Any option can still be overridden on the command line.
+
+host = "0.0.0.0"
+port = 9002
+
+[http]
+endpoint = "https://siem.example.com/ingest"
+batch_size = 100
+max_age_ms = 100
+timeout = 5
+insecure = false
+
+[http.headers]
+Authorization = "Bearer <token>"
